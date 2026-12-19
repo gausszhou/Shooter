@@ -8,7 +8,7 @@ public class AboutScreen extends Form implements CommandListener
   {
     super("About");
     this.midlet = midlet;
-    StringItem stringItem = new StringItem(null,"MyGame\nVersion 1.0.0\nBy Muhammad Rehan Saeed");
+    StringItem stringItem = new StringItem(null,"Shooter\nVersion 0.1.0\nBy Muhammad Rehan Saeed");
     append(stringItem);
     addCommand(backCommand);
     setCommandListener(this);

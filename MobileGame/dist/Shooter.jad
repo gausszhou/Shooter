@@ -1,0 +1,9 @@
+MIDlet-1: Shooter, res/icon.png, MyGame
+MIDlet-Name: Shooter
+MIDlet-Vendor: Muhammad Rehan Saeed
+MIDlet-Version: 0.1.0
+MIDlet-Icon: res/icon.png
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
+MIDlet-Jar-URL: Shooter.jar
+MIDlet-Jar-Size: 128482

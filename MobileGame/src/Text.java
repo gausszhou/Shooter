@@ -2,7 +2,7 @@ import javax.microedition.lcdui.*;
 import javax.microedition.lcdui.game.*;
 
 /**
- * <p>Title: MobileGame</p>
+ * <p>Title: Shooter</p>
  *
  * <p>Description: </p>
  *

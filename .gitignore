@@ -328,3 +328,7 @@ ASALocalRun/
 
 # MFractors (Xamarin productivity tool) working folder 
 .mfractor/
+
+# J2ME / NetBeans build output and Windows thumbnail cache
+MobileGame/build/
+Thumbs.db

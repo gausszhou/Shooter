@@ -8,7 +8,7 @@ public class MainMenuScreen extends List implements CommandListener
 
   public MainMenuScreen(MyGame midlet)
   {
-    super("MyGame",Choice.IMPLICIT);
+    super("Shooter",Choice.IMPLICIT);
     this.midlet = midlet;
     append("New Game",null);
     append("Settings",null);
